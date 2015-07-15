@@ -31,7 +31,7 @@ What you can do here
 - no request (go to the original Kimai site)
 
 
-You can get more information about the original time-tracking software:
+You can get more information about the **original** time-tracking software:
 
 * at [website](http://www.kimai.org)
 * at [forum](http://forum.kimai.org)
