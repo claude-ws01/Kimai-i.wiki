@@ -1,4 +1,4 @@
-Kimai Time Tracking - mysqli version
+Kimai-i Time Tracking
 ====================================
 
 (This is NOT the repository of The original Kimai)
