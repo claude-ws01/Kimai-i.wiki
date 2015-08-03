@@ -13,6 +13,7 @@ It is a branch from original Kimai v0.9.3rc1. It includes
 * Corrected all encountered "strict standards" PHP 5.5 warnings.
 * Code revision & optimisation... now closer to PSR1.
 * ... and many more improvements.
+
 Enjoy
 
 Claude.
