@@ -1,23 +1,19 @@
 Kimai Time Tracking - mysqli version
 ====================================
 
-This is NOT the repository of Kimai.
+(This is NOT the repository of The original Kimai)
 
-It is a branch from original Kimai v0.9.3rc1.
-It includes
- - Implementation of mysqli
- - Revision of rendering of Timesheet, Export, Expenses, Invoice (header & content alignments)
- - New skin (almost like the original but less flashy)
- - Few bug corrections
- - Revised & cleaned language files (only EN and FR)
- - corrected all "strict standards" PHP 5.5 warnings I have encountered.
+It is a branch from original Kimai v0.9.3rc1. It includes
 
-I did not pull requested into the original version because I did too many reformatting of the PHP & Js files and it would be a bit too much. (by reformatting understand, layout to PSR standards, sorting of
-functions (methods) in some of the biggest PHP files. But the Naming is still original)
-
-Still I want to make it available to the Kimai Team (or anybody else) that may be interested in using it.
-
-Kind regards,
+Implementation of mysqli
+Revision of rendering of Timesheet, Export, Expenses, Invoice (header & content alignments)
+New standard skin (almost like the original but less flashy)
+Many bug corrections
+Revised & cleaned language files (only EN and FR)
+Corrected all encountered "strict standards" PHP 5.5 warnings.
+Code revision & optimisation... now closer to PSR1.
+... and many more improvements.
+Enjoy
 
 Claude.
 
@@ -25,15 +21,7 @@ Claude.
 
 What you can do here
 ====================
-- download it
-- ask questions
-- post bug & solution you find
-- no request (go to the original Kimai site)
-
-
-You can get more information about the **original** time-tracking software:
-
-* at [website](http://www.kimai.org)
-* at [forum](http://forum.kimai.org)
-* in [documentation](http://www.kimai.org/documentation/)
+download it
+ask questions
+post bug & solution you find
 
